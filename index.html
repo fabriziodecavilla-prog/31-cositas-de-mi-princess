@@ -205,11 +205,9 @@ footer {
 
 <div class="hero">
   <img src="nuestra-foto.jpg" alt="Nosotros">
-  <div class="caption">Mi lugar favorito siempre será contigo.</div>
 </div>
 
-<h2 class="section-title">Un pequeño universo nuestro</h2>
-<div class="section-sub">Una cosita especial cada día ♡</div>
+<h2 class="section-title">Cosita especial cada día</h2>
 
 <div class="grid" id="cards"></div>
 
@@ -220,21 +218,26 @@ footer {
 <div class="modal" id="modal" onclick="closeOutside(event)">
   <div class="letter">
     <button class="close" onclick="closeLetter()">×</button>
-    <div class="eyebrow" style="text-align:center">A letter for you</div>
-    <h2 id="letterTitle"></h2>
+<div class="eyebrow" style="text-align:center">Mi carta para ti ♡</div>    <h2 id="letterTitle"></h2>
     <p id="letterText"></p>
     <div class="letter-end">Con amor ♡</div>
   </div>
 </div>
 
 <script>
+
 const memories = [
   {
     day:1,
     title:"Nuestra primera cosita",
-    text:"Aquí va el mensaje especial del día 1."
+    text:`Hay tantísimas cosas que me fascinan de ti que no sabría ni por dónde empezar, así que mejor decidí hacerte esto.
+
+Durante todo diciembre voy a estarte dejando una pequeña cosa cada día: algo que amo de ti, algo que admiro, un recuerdo, algo que me haces sentir o simplemente una cosita que me hace pensar en ti.
+
+Algunas van a ser palabras, otras recuerdos, fotos o pequeñas sorpresas. Pero todas tienen algo en común: son cositas que amo de ti, mi princess. ♡`
   }
 ];
+
 
 const today = new Date();
 const currentDay = 1;
