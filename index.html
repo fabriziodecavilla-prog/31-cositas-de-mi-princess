@@ -845,6 +845,22 @@ footer {
 .preview-controls select {padding:9px 12px;border:1px solid #d8c7aa;background:#fffdf8;color:#51443c;font:12px 'Quicksand',sans-serif}
 .preview-count {font-size:10px;color:#8e7045;letter-spacing:1px;margin-top:10px}
 
+
+/* DAYS 11–13 */
+.day12-polaroid-wrap{display:flex;justify-content:center;margin:28px auto 10px;padding:10px}
+.day12-polaroid{width:min(82%,340px);background:#fff;border:1px solid #e8e2d9;padding:12px 12px 0;box-shadow:0 12px 28px #4b382526;transform:rotate(-2deg)}
+.day12-polaroid img{width:100%;height:350px;max-height:58vh;object-fit:cover;display:block;background:#f2eadf}
+.day12-caption{min-height:76px;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px 5px 15px;font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.25;color:#51443c}
+.day13-art{position:relative;max-width:480px;height:330px;margin:15px auto 25px;overflow:hidden;background:#fff8ed;border:1px solid #eadcc8}
+.day13-canvas{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-3deg);width:190px;height:175px;background:#fffdf7;border:10px solid #d9b98e;box-shadow:0 8px 18px #4b38251e;display:flex;align-items:center;justify-content:center;flex-direction:column;color:#8e7045;font-family:'Cormorant Garamond',serif}
+.day13-four{font-size:74px;line-height:.85;font-weight:600}.day13-months{font-size:28px;letter-spacing:2px}
+.day13-brush{position:absolute;width:15px;height:145px;border-radius:8px;background:linear-gradient(to bottom,#d6a66e 0 68%,#9b7048 68% 100%);box-shadow:0 4px 9px #4b382522}
+.day13-brush:before{content:'';position:absolute;top:-17px;left:-3px;width:21px;height:28px;border-radius:55% 55% 35% 35%;background:#c98791}
+.day13-brush.one{left:19%;top:25%;transform:rotate(-32deg)}.day13-brush.two{right:19%;top:23%;transform:rotate(32deg)}.day13-brush.two:before{background:#8ca9a0}
+.day13-splash{position:absolute;width:17px;height:17px;border-radius:50%;background:#d99aa2;box-shadow:16px 13px 0 #e7c18e,-13px 23px 0 #a9bda6}.day13-splash.left{left:10%;bottom:17%}.day13-splash.right{right:12%;top:15%;transform:scale(.8);background:#a9bda6}
+.day13-message{text-align:center;margin:26px auto 4px;font-family:'Cormorant Garamond',serif;font-size:30px;line-height:1.25;color:#8e7045}
+@media(max-width:430px){.day12-polaroid img{height:310px}.day13-art{height:290px}.day13-canvas{width:165px;height:155px}.day13-brush{height:125px}.day13-message{font-size:27px}}
+
 </style>
 </head>
 
@@ -1034,10 +1050,26 @@ function openDailyMemory(day){
     10: {
       title:"Always My Number One ♡",
       body:`Hay algo que quiero que nunca se te olvide.\n\nPor más que estén mis amigos, mis papás, mis hermanos, nuestros conocidos, los que todavía no conocemos y todas las personas que forman parte de nuestras vidas, quiero que sepas que tú siempre vas a ser mi prioridad.\n\nA veces habrá personas que nos pidan opiniones, que quieran nuestra atención o que, incluso sin tener malas intenciones, puedan terminar poniéndose en medio de nosotros o desviándonos un poquito de lo que queremos construir juntos. Pero quiero que tengas siempre claro que yo sé perfectamente dónde estás tú en mi vida y que nunca quiero que tengas que competir con nadie por ese lugar.\n\nTambién quiero que nunca te guardes algo que te incomode. Si alguna persona, situación o actitud te hace sentir mal, quiero que me lo digas. Nunca quiero que sientas que tienes que quedarte callada para evitar un problema o que tus sentimientos pasan a segundo plano.\n\nYou are my number one, Natalia. Y quiero que sepas que ponerte primero nunca va a ser una obligación ni algo que sienta que me quita de otras partes de mi vida. Al contrario, lo hago con muchísimo gusto porque te amo, porque me encanta compartir mi vida contigo y porque estar a tu lado me hace querer ser una mejor persona.\n\nNunca dudes del lugar que tienes en mi vida. Te elijo a ti, siempre. ♡`
-    }
+    },
+    11: {
+      title:"Thank You for Listening ♡",
+      body:`Quería dejarte esta pequeña notita para agradecerte por escucharme, por darme tu tiempo y por poder tener conversaciones así contigo.\n\nNo sabes cuánto valoro poder hablar contigo de las cosas que realmente importan, sentir que puedo compartir lo que pasa por mi cabeza y saber que estás ahí.\n\nMe encanta que podamos tener estos espacios y seguir aprendiendo a entendernos cada vez mejor.\n\nGracias por ser tú y por escucharme. Te amo, princess. ♡`
+    },
+    12: { title:"You don't need a new dress to look beautiful ♡", custom:true },
+    13: { title:"Four Months ♡", custom:true }
   };
   const page=pages[day];
   if(!page) return;
+  if(day===12){
+    const content=`<div class="day12-polaroid-wrap"><div class="day12-polaroid"><img src="natalia-pintura.jpeg" alt="Natalia llena de pintura"><div class="day12-caption">Honestly, you look hot like this, don't you agree? ♡</div></div></div>`;
+    dailyPage(page.title,content,"A LITTLE REMINDER ♡");
+    return;
+  }
+  if(day===13){
+    const content=`<div class="day13-art" aria-label="Dos pinceles y un canvas que dice 4 months"><div class="day13-brush one"></div><div class="day13-brush two"></div><div class="day13-canvas"><div class="day13-four">4</div><div class="day13-months">months</div></div><div class="day13-splash left"></div><div class="day13-splash right"></div></div><div class="day13-message">Best 4 months.<br>Ready for the next four. ♡</div>`;
+    dailyPage(page.title,content,"13.08.26 — 13.12.26");
+    return;
+  }
   if(day===5){
     const top = Array.from({length:5},(_,i)=>`<div class="friend-photo"><img src="amigos-${i+1}.jpeg" alt="Amigos ${i+1}" onerror="this.style.display='none'"></div>`).join("");
     const bottom = Array.from({length:5},(_,i)=>`<div class="friend-photo"><img src="amigas-${i+1}.jpeg" alt="Amigas ${i+1}" onerror="this.style.display='none'"></div>`).join("");
