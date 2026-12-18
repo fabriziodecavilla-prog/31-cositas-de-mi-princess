@@ -861,6 +861,54 @@ footer {
 .day13-message{text-align:center;margin:26px auto 4px;font-family:'Cormorant Garamond',serif;font-size:30px;line-height:1.25;color:#8e7045}
 @media(max-width:430px){.day12-polaroid img{height:310px}.day13-art{height:290px}.day13-canvas{width:165px;height:155px}.day13-brush{height:125px}.day13-message{font-size:27px}}
 
+
+/* DAYS 14–17 */
+.day14-mode{background:#080b19 url('galaxia-cuadro.jpeg') center center/cover fixed!important;color:#f7f1e8}
+.day14-mode:before{content:"";position:fixed;inset:0;background:linear-gradient(180deg,rgba(5,8,22,.62),rgba(7,8,24,.78));pointer-events:none;z-index:0}
+.day14-mode .daily-shell{position:relative;z-index:1}
+.day14-mode .daily-page{background:rgba(7,10,27,.40);border:1px solid rgba(255,255,255,.28);box-shadow:0 15px 55px #0008;backdrop-filter:blur(2px);color:#f7f1e8}
+.day14-mode .daily-page:before{border-color:#ffffff40}
+.day14-mode .daily-kicker,.day14-mode .daily-title,.day14-mode .daily-copy,.day14-mode .daily-end{color:#f7f1e8}
+.day14-mode .daily-title{text-shadow:0 3px 18px #000}
+.day14-art-note{max-width:520px;margin:0 auto 18px;text-align:center;font-size:11px;letter-spacing:2px;color:#e8d9ff}
+.day14-copy{max-width:540px;margin:20px auto 0;font-size:14px;line-height:2.05;text-align:center;color:#fff}
+.day15-list{display:grid;gap:24px;margin:25px auto 5px;max-width:520px}
+.day15-item{background:#fff;border:1px solid #e8ddcc;padding:11px 11px 16px;box-shadow:0 8px 22px #4b38251a}
+.day15-item:nth-child(1){transform:rotate(-.7deg)}.day15-item:nth-child(2){transform:rotate(.7deg)}.day15-item:nth-child(3){transform:rotate(-.3deg)}
+.day15-item img{width:100%;height:300px;object-fit:cover;display:block;background:#eee}
+.day15-item h3{font:600 25px 'Cormorant Garamond',serif;color:#8e7045;text-align:center;margin:14px 5px 7px}
+.day15-item p{font-size:12px;line-height:1.85;color:#51443c;margin:0 7px;text-align:center}
+.day16-gallery{max-width:620px;margin:12px auto 20px;display:grid;gap:15px}
+.day16-feature{background:#fff;padding:9px 9px 13px;box-shadow:0 8px 24px #4b38251e;transform:rotate(-.35deg)}
+.day16-feature:nth-child(2){transform:rotate(.35deg)}
+.day16-feature img{display:block;width:100%;height:clamp(270px,65vw,470px);object-fit:cover;background:#eee}
+.day16-feature figcaption{text-align:center;font:italic 19px 'Cormorant Garamond',serif;color:#8e7045;padding:9px 3px 0}
+.day16-small-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.day16-small{background:#fff;padding:6px 6px 9px;box-shadow:0 5px 14px #4b38251a;transform:rotate(-1deg)}
+.day16-small:nth-child(even){transform:rotate(1deg)}
+.day16-small img{width:100%;height:clamp(115px,30vw,190px);object-fit:cover;display:block;background:#eee}
+.day16-copy{text-align:center;max-width:520px;margin:25px auto;font-size:13px;line-height:1.95}
+.day16-video-title{text-align:center;font:26px 'Cormorant Garamond',serif;color:#8e7045;margin:24px 0 12px}
+.day16-video{display:block;width:100%;max-width:520px;margin:0 auto;border:8px solid #fff;box-shadow:0 8px 22px #4b38251c;background:#111}
+.day16-next{text-align:center;margin:20px auto 4px}
+.day16-next button,.day17-button{border:1px solid #927951;background:#51402e;color:#fff8eb;padding:13px 20px;font:11px 'Quicksand',sans-serif;letter-spacing:1px;cursor:pointer}
+.day16-punchline{min-height:55vh;display:flex;align-items:center;justify-content:center;text-align:center;font:clamp(34px,8vw,54px)/1.25 'Cormorant Garamond',serif;color:#8e7045;padding:20px}
+.day17-wrap{max-width:520px;margin:0 auto}
+.day17-top{text-align:center;color:#a18456;font-size:10px;letter-spacing:2px;margin-bottom:18px}
+.day17-progress{height:5px;background:#eadfce;border-radius:9px;overflow:hidden;margin:0 0 22px}
+.day17-progress span{display:block;height:100%;background:#a18456;transition:width .2s}
+.day17-question{font:30px/1.2 'Cormorant Garamond',serif;text-align:center;color:#8e7045;margin:20px 0 24px}
+.day17-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.day17-choice{min-height:48px;border:1px solid #d8c7aa;background:#fffdf8;color:#51443c;padding:10px 8px;font:12px 'Quicksand',sans-serif;cursor:pointer}
+.day17-choice.selected{background:#51402e;color:#fff8eb;border-color:#51402e}
+.day17-nav{display:flex;justify-content:space-between;gap:10px;margin:22px 0}
+.day17-nav button:disabled{opacity:.35;cursor:default}
+.day17-results{display:grid;gap:9px;margin:20px 0}
+.day17-result{display:flex;justify-content:space-between;gap:12px;align-items:center;background:#fffdf8;border:1px solid #e4d7c3;padding:12px 14px;font-size:11px}
+.day17-result strong{color:#8e7045;text-align:right}
+.day17-note{text-align:center;font-size:11px;line-height:1.8;color:#8b7964;margin:18px 0}
+@media(max-width:430px){.day15-item img{height:270px}.day16-small-grid{gap:7px}.day16-small{padding:4px}.day16-small img{height:120px}.day17-choices{gap:7px}.day17-choice{font-size:11px;padding:9px 5px}}
+
 </style>
 </head>
 
@@ -1017,7 +1065,7 @@ function openLetter(memory){
 function closeLetter(){ document.getElementById("modal").classList.remove("show"); }
 function closeOutside(e){ if(e.target.id==="modal") closeLetter(); }
 
-function closeDaily(){ document.getElementById("dailyModal").classList.remove("show"); }
+function closeDaily(){ document.getElementById("dailyModal").classList.remove("show","day14-mode"); }
 function dailyPage(title, content, kicker="A LITTLE SOMETHING FOR YOU"){
   document.getElementById("dailyContent").innerHTML = `<section class="daily-page"><div class="daily-kicker">${kicker}</div><h2 class="daily-title">${title}</h2>${content}</section>`;
   document.getElementById("dailyModal").classList.add("show");
@@ -1025,6 +1073,10 @@ function dailyPage(title, content, kicker="A LITTLE SOMETHING FOR YOU"){
 }
 
 function openDailyMemory(day){
+  if(day===14){ openGalaxyDay(); return; }
+  if(day===15){ openAdmirationDay(); return; }
+  if(day===16){ openChipinqueDay(); return; }
+  if(day===17){ openConcertGame(); return; }
   const pages = {
     4: {
       title:"That Night at Nina's ♡",
@@ -1083,6 +1135,82 @@ function openDailyMemory(day){
     extra=`<div class="daily-song"><div class="daily-kicker">GRANT GUSTIN · THE FLASH</div><div class="song-name">Running Home to You</div><a class="daily-link" href="https://open.spotify.com/search/Running%20Home%20to%20You%20Grant%20Gustin" target="_blank" rel="noopener">LISTEN ON SPOTIFY ↗</a></div>`;
   }
   dailyPage(page.title,`${extra}<div class="daily-copy">${escapeHTML(page.body).replace(/\n/g,'<br>')}</div><div class="daily-end">♡</div>`);
+}
+
+
+
+/* DAY 14 — UNDER THE SAME GALAXY */
+function openGalaxyDay(){
+  const text=`En este cuadro, por más que parezca que me lo inventé, todo comenzó con una galaxia que, por sí misma, quizás no tiene tanto significado. Pero cuando le fui agregando detalles, me di cuenta de que para mí simboliza la forma en la que te convertiste tú en esa galaxia que quiero ver.
+
+Pero, sobre todo, el dibujo de nosotros dos simboliza cómo quiero estar contigo en la vida y ver las cosas pasar juntos.
+
+Y también es una invitación a ir stargazing soon. ♡`;
+  document.getElementById("dailyModal").classList.add("day14-mode");
+  dailyPage("Under the Same Galaxy ♡",`<div class="day14-art-note">A LITTLE PIECE OF OUR UNIVERSE</div><div class="day14-copy">${escapeHTML(text).replace(/\n/g,"<br><br>")}</div><div class="daily-end">♡</div>`,`14 · UNDER THE SAME GALAXY`);
+}
+
+/* DAY 15 — THREE THINGS I ADMIRE ABOUT YOU */
+function openAdmirationDay(){
+  const items=[
+    {image:"admiration-01.jpeg",title:"Your Determination",text:"Admiro muchísimo tu perseverancia, tu resiliencia y la forma en la que luchas por conseguir las cosas que te propones. Me encanta que no te rindas fácilmente y que tengas esa determinación para seguir adelante."},
+    {image:"admiration-02.jpeg",title:"The Way You Make Sure Everyone Has Fun",text:"Admiro cómo siempre buscas que las cosas sean divertidas para todos, cómo te importa que las personas a tu alrededor la pasen bien y cómo haces que hasta los momentos más sencillos sean especiales."},
+    {image:"admiration-03.jpeg",title:"Your Way of Letting Me Express Myself Freely",text:"Admiro cómo me sonríes y cómo siempre encuentras un momentito para preguntarme cómo me siento. Me encanta la manera tan sensible y sensata en la que me ayudas a comunicarme y a sacar lo que tengo en la cabeza, incluso cuando me cuesta muchísimo encontrar las palabras. Sé que muchas veces notas que me está costando y aun así encuentras la forma de ayudarme a entender y expresar exactamente lo que siento."}
+  ];
+  const html=items.map(x=>`<article class="day15-item"><img src="${x.image}" alt="${x.title}" loading="lazy"><h3>${x.title}</h3><p>${x.text}</p></article>`).join("");
+  dailyPage("3 Things I Admire About You ♡",`<div class="day15-list">${html}</div><div class="daily-end">♡</div>`,`A FEW THINGS I ADMIRE`);
+}
+
+/* DAY 16 — FIRST OUTDOORSY DATE */
+let chipinqueSlide=0;
+function openChipinqueDay(){
+  chipinqueSlide=0;
+  const smallTop=["chipinque-01.jpeg","chipinque-02.jpeg","chipinque-03.jpeg"];
+  const smallBottom=["chipinque-05.jpeg","chipinque-06.jpeg","chipinque-07.jpeg"];
+  const small=(arr)=>`<div class="day16-small-grid">${arr.map((f,i)=>`<div class="day16-small"><img src="${f}" alt="Recuerdo de Chipinque" loading="lazy"></div>`).join("")}</div>`;
+  const gallery=`<div class="day16-gallery">
+    <figure class="day16-feature"><img src="chipinque-portada.jpeg" alt="Nosotros caminando en Chipinque"><figcaption>Un poquito de nuestra aventura ♡</figcaption></figure>
+    ${small(smallTop)}
+    <figure class="day16-feature"><img src="chipinque-04.jpeg" alt="Natalia con las flores"><figcaption>Y las flores que te regalé ♡</figcaption></figure>
+    ${small(smallBottom)}
+  </div>`;
+  const text=`Me encantó pasar contigo este hike y poder hacer algo que nos gusta mucho a los dos, que es el deporte juntos. Espero tener muchas más aventuras así contigo. ♡`;
+  dailyPage("First Outdoorsy Date ♡",`${gallery}<div class="day16-copy">${text}</div><div class="day16-video-title">Ahhh y también ve este video rápido</div><video class="day16-video" controls playsinline preload="metadata"><source src="chipinque-video.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><div class="day16-next"><button onclick="showChipinquePunchline()">DESLIZA PARA SEGUIR →</button></div>`,`CHIPINQUE · DECEMBER 16, 2026`);
+}
+function showChipinquePunchline(){
+  dailyPage("First Outdoorsy Date ♡",`<div class="day16-punchline">Me darías el honor de darte la mano hoy... ¿o tampoco? ♡</div><div class="day16-next"><button onclick="openChipinqueDay()">← VOLVER A LAS FOTOS</button></div>`,`ONE LAST QUESTION...`);
+}
+
+/* DAY 17 — CONCERT NIGHT PREDICTIONS */
+const concertPeople=["Fer","Loretta","Luz","Analu","Rebe","Natalia","Meme","Diego","Fabrizio","Josema"];
+const concertQuestions=[
+  "¿Quién es más probable que se sepa menos canciones?",
+  "¿Quién es más probable que se sepa más canciones?",
+  "¿Quién es más probable que sea el primero en sentarse?",
+  "¿Quién es más probable que sea el que menos se siente?",
+  "¿Quién es más probable que coma más?",
+  "¿Quién es más probable que no se canse nunca de gritar?",
+  "¿Quién es más probable que tome más fotos y videos?"
+];
+const CONCERT_STORAGE_KEY="concertPredictionsNatalia2026";
+let concertAnswers=(()=>{try{return JSON.parse(localStorage.getItem(CONCERT_STORAGE_KEY))||Array(concertQuestions.length).fill("");}catch(e){return Array(concertQuestions.length).fill("");}})();
+let concertIndex=0;
+let concertFinished=false;
+function saveConcertAnswers(){try{localStorage.setItem(CONCERT_STORAGE_KEY,JSON.stringify(concertAnswers));}catch(e){}}
+function openConcertGame(){concertFinished=false;concertIndex=0;showConcertQuestion();}
+function showConcertQuestion(){
+  const i=concertIndex, selected=concertAnswers[i];
+  const choices=concertPeople.map(name=>`<button class="day17-choice ${selected===name?'selected':''}" onclick="chooseConcertPerson('${name}')">${name}</button>`).join("");
+  const progress=((i+1)/concertQuestions.length)*100;
+  dailyPage("¿Quién es más probable que...? ♡",`<div class="day17-wrap"><div class="day17-top">CONCERT NIGHT · PREDICCIONES</div><div class="day17-progress"><span style="width:${progress}%"></span></div><div class="day17-top">PREGUNTA ${i+1} DE ${concertQuestions.length}</div><div class="day17-question">${concertQuestions[i]}</div><div class="day17-choices">${choices}</div><div class="day17-nav"><button class="day17-button" onclick="concertBack()" ${i===0?'disabled':''}>← ANTERIOR</button><button class="day17-button" onclick="concertNext()" ${!selected?'disabled':''}>${i===concertQuestions.length-1?'VER RESULTADOS →':'SIGUIENTE →'}</button></div><div class="day17-note">Cada quien contesta desde su propio celular. Las respuestas se guardan solamente en este navegador para que después puedan comparar sus predicciones. ♡</div></div>`,`TU CONCERT NIGHT PREDICTIONS`);
+}
+function chooseConcertPerson(name){concertAnswers[concertIndex]=name;saveConcertAnswers();showConcertQuestion();}
+function concertBack(){if(concertIndex>0){concertIndex--;showConcertQuestion();}}
+function concertNext(){if(!concertAnswers[concertIndex])return;if(concertIndex<concertQuestions.length-1){concertIndex++;showConcertQuestion();}else showConcertResults();}
+function showConcertResults(){
+  concertFinished=true;
+  const rows=concertQuestions.map((q,i)=>`<div class="day17-result"><span>${i+1}. ${q}</span><strong>${escapeHTML(concertAnswers[i]||"—")}</strong></div>`).join("");
+  dailyPage("Tus predicciones ♡",`<div class="day17-wrap"><div class="day17-top">CONCERT NIGHT · RESULTADOS</div><div class="day17-results">${rows}</div><p class="day17-note">Tómale screenshot a esta pantalla y después comparen sus predicciones en persona. Cuando termine el concierto podrán comprobar quién le atinó. ♡</p><div class="day17-nav"><button class="day17-button" onclick="concertIndex=0;showConcertQuestion()">EDITAR RESPUESTAS</button><button class="day17-button" onclick="closeDaily()">LISTO ♡</button></div></div>`,`RESULTS`);
 }
 
 function escapeHTML(value){
